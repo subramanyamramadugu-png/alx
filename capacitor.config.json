@@ -1,0 +1,12 @@
+{
+  "appId": "com.alxbharat.app",
+  "appName": "ALX Bharat",
+  "webDir": "dist",
+  "plugins": {
+    "GoogleAuth": {
+      "scopes": ["profile", "email"],
+      "serverClientId": "664124520488-97ogvt9bklt9fisi9dnpgct0pnnbusua.apps.googleusercontent.com",
+      "forceCodeForRefreshToken": true
+    }
+  }
+}

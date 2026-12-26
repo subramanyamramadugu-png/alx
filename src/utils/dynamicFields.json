@@ -1,0 +1,146 @@
+{
+  "categories": {
+    "cars": {
+      "name": "Cars",
+      "screens": [
+        {
+          "screenNumber": 1,
+          "title": "Include some details",
+          "fields": [
+            { "id": "brand", "label": "Brand", "type": "select", "required": true, "options": ["Maruti Suzuki", "Hyundai", "Tata", "Mahindra", "Honda", "Toyota", "Kia", "Ford", "Renault"] },
+            { "id": "year", "label": "Year", "type": "number", "required": true, "placeholder": "e.g. 2021" },
+            { "id": "fuel", "label": "Fuel", "type": "button_group", "required": true, "options": ["CNG & Hybrids", "Diesel", "Electric", "LPG", "Petrol"] },
+            { "id": "transmission", "label": "Transmission", "type": "button_group", "required": true, "options": ["Automatic", "Manual"] },
+            { "id": "kmDriven", "label": "KM driven", "type": "number", "required": true, "placeholder": "e.g. 45000" },
+            { "id": "owners", "label": "No. of Owners", "type": "button_group", "required": false, "options": ["1st", "2nd", "3rd", "4th+"] }
+          ]
+        }
+      ]
+    },
+    "properties": {
+      "name": "Properties",
+      "screens": [
+        {
+          "screenNumber": 1,
+          "title": "Include some details",
+          "fields": [
+            { "id": "propertySubtype", "label": "Type", "type": "button_group", "required": true, "options": ["Apartments", "Independent Houses", "Luxury Villas"] },
+            { "id": "bhk", "label": "BHK", "type": "button_group", "required": true, "options": ["1", "2", "3", "4", "4+"] },
+            { "id": "bathrooms", "label": "Bathrooms", "type": "button_group", "required": true, "options": ["1", "2", "3", "4+"] },
+            { "id": "furnishing", "label": "Furnishing", "type": "button_group", "required": true, "options": ["Furnished", "Semi-Furnished", "Unfurnished"] },
+            { "id": "listedBy", "label": "Listed by", "type": "button_group", "required": true, "options": ["Owner", "Dealer", "Builder"] },
+            { "id": "superBuiltupArea", "label": "Super Builtup area (sqft)", "type": "number", "required": true },
+            { "id": "carpetArea", "label": "Carpet Area (sqft)", "type": "number", "required": false },
+            { "id": "totalFloors", "label": "Total Floors", "type": "number", "required": false },
+            { "id": "floorNo", "label": "Floor No", "type": "number", "required": false },
+            { "id": "carParking", "label": "Car Parking", "type": "button_group", "required": false, "options": ["1", "2", "3", "3+"] },
+            { "id": "lift", "label": "Lift", "type": "button_group", "required": false, "options": ["Yes", "No"] },
+            { "id": "facing", "label": "Facing", "type": "select", "required": false, "options": ["East", "West", "North", "South", "North-East", "North-West", "South-East", "South-West"] }
+          ]
+        }
+      ]
+    },
+    "mobiles": {
+      "name": "Mobiles",
+      "screens": [
+        {
+          "screenNumber": 1,
+          "title": "Include some details",
+          "fields": [
+            { "id": "brand", "label": "Brand", "type": "select", "required": true, "options": ["iPhone", "Samsung", "Mi / Xiaomi", "Realme", "Vivo", "Oppo", "OnePlus", "Motorola"] }
+          ]
+        }
+      ]
+    },
+    "jobs": {
+      "name": "Jobs",
+      "screens": [
+        {
+          "screenNumber": 1,
+          "title": "Include Job details",
+          "fields": [
+            { "id": "jobType", "label": "Job Type", "type": "button_group", "required": true, "options": ["Full-time", "Part-time", "Contract", "Work from Home"] },
+            { "id": "salaryPeriod", "label": "Salary Period", "type": "button_group", "required": true, "options": ["Hourly", "Monthly", "Weekly", "Yearly"] },
+            { "id": "positionType", "label": "Position Type", "type": "select", "required": true, "options": ["Sales & Marketing", "Data Entry / Back Office", "Driver", "Office Assistant", "Teacher", "Cook / Chef", "IT & Engineers"] }
+          ]
+        }
+      ]
+    },
+    "fashion": {
+      "name": "Fashion",
+      "screens": [
+        {
+          "screenNumber": 1,
+          "title": "Include details",
+          "fields": [
+            { "id": "fashionType", "label": "Type", "type": "select", "required": true, "options": ["Men Clothes", "Women Clothes", "Watches", "Footwear", "Accessories"] }
+          ]
+        }
+      ]
+    },
+    "bikes": {
+      "name": "Bikes",
+      "screens": [
+        {
+          "screenNumber": 1,
+          "title": "Include some details",
+          "fields": [
+            { "id": "brand", "label": "Brand", "type": "select", "required": true, "options": ["Hero", "Honda", "Royal Enfield", "Bajaj", "TVS", "Yamaha", "Suzuki", "KTM"] },
+            { "id": "year", "label": "Year", "type": "number", "required": true },
+            { "id": "fuel", "label": "Fuel", "type": "button_group", "required": true, "options": ["Petrol", "Electric"] },
+            { "id": "kmDriven", "label": "KM driven", "type": "number", "required": true },
+            { "id": "owners", "label": "No. of Owners", "type": "button_group", "required": false, "options": ["1st", "2nd", "3rd"] }
+          ]
+        }
+      ]
+    },
+    "electronics": {
+      "name": "Electronics & Appliances",
+      "screens": [
+        {
+          "screenNumber": 1,
+          "title": "Include some details",
+          "fields": [
+            { "id": "type", "label": "Type", "type": "select", "required": true, "options": ["TVs", "Computers & Laptops", "Cameras & Lenses", "Printers & Monitors", "Fridges", "ACs", "Washing Machines"] }
+          ]
+        }
+      ]
+    },
+    "furniture": {
+      "name": "Furniture",
+      "screens": [
+        {
+          "screenNumber": 1,
+          "title": "Include some details",
+          "fields": [
+            { "id": "type", "label": "Type", "type": "select", "required": true, "options": ["Sofa & Dining", "Beds & Wardrobes", "Home Decor & Garden", "Kids Furniture", "Other Household Items"] }
+          ]
+        }
+      ]
+    },
+    "books_sports": {
+      "name": "Books, Sports & Hobbies",
+      "screens": [
+        {
+          "screenNumber": 1,
+          "title": "Include Details",
+          "fields": [
+            { "id": "type", "label": "Category Type", "type": "select", "required": true, "options": ["Books", "Sports Equipment", "Musical Instruments", "Other Hobbies"] }
+          ]
+        }
+      ]
+    },
+    "services": {
+      "name": "Services",
+      "screens": [
+        {
+          "screenNumber": 1,
+          "title": "Include Service Details",
+          "fields": [
+            { "id": "type", "label": "Service Type", "type": "select", "required": true, "options": ["Electronics Repair", "Education & Classes", "Drivers & Taxi", "Health & Beauty", "Home Design & Repair"] }
+          ]
+        }
+      ]
+    }
+  }
+}

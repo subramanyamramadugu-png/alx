@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "664124520488",
+    "firebase_url": "https://alxbharat-web-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "alxbharat-web",
+    "storage_bucket": "alxbharat-web.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:664124520488:android:e24459d82eca4a5edc9d1d",
+        "android_client_info": {
+          "package_name": "com.alxbharat.alx"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "664124520488-s517319c5lpe31p0rjc8m5d8i3uamnee.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.alxbharat.alx",
+            "certificate_hash": "b0d88b37970a11c66056bc802bd6abf5571458ee"
+          }
+        },
+        {
+          "client_id": "664124520488-97ogvt9bklt9fisi9dnpgct0pnnbusua.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCk8RgHuCBT6F3ORb3oNNX83idUNQkm_1c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "664124520488-97ogvt9bklt9fisi9dnpgct0pnnbusua.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "664124520488-nmbhmr6f5o6v5qra2inu1v57s8ihjspu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.myNewApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

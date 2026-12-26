@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">alx bharat</string>
+    <string name="title_activity_main">alx bharat</string>
+    <string name="package_name">com.alxbharat.alx</string>
+    <string name="custom_url_scheme">com.alxbharat.alx</string>
+    
+    <!-- గూగుల్ లాగిన్ కోసం ఇది చాలా ముఖ్యమైనది -->
+    <string name="server_client_id">664124520488-97ogvt9bklt9fisi9dnpgct0pnnbusua.apps.googleusercontent.com</string>
+</resources>

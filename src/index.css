@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* స్క్రోల్‌బార్ కనిపించకుండా (హైడ్) చేయడానికి చిన్న కస్టమ్ క్లాస్ */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

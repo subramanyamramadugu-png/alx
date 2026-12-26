@@ -1,0 +1,24 @@
+{
+  "te": {
+    "title": "సురక్షితమైన లావాదేవీ కోసం సూచనలు",
+    "points": [
+      "వస్తువును ప్రత్యక్షంగా చూశాకే డబ్బులు చెల్లించండి.",
+      "ఎవరికీ ముందస్తుగా (Advance) డబ్బులు పంపవద్దు.",
+      "ఇతర వ్యక్తులను కలిసేటప్పుడు బహిరంగ ప్రదేశాల్లోనే కలవండి.",
+      "మీ బ్యాంక్ వివరాలు లేదా OTP ఎవరితోనూ పంచుకోవద్దు.",
+      "అనుమానాస్పదంగా అనిపిస్తే వెంటనే మాకు రిపోర్ట్ చేయండి."
+    ],
+    "button": "Continue to Chat"
+  },
+  "en": {
+    "title": "Safety Tips for Secure Transactions",
+    "points": [
+      "Inspect the item in person before making any payment.",
+      "Never send advance payments to anyone.",
+      "Always meet buyers or sellers in public places.",
+      "Do not share your bank details or OTP with anyone.",
+      "Report immediately to us if you notice anything suspicious."
+    ],
+    "button": "Continue to Chat"
+  }
+}
